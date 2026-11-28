@@ -1,6 +1,6 @@
 cask "gitwolf" do
-  version "0.1.2"
-  sha256 "6239e35a63c15813926b61b01accf039c31b30a8baf6f16965004955706e8073"
+  version "0.2.0"
+  sha256 "4ddb67e1f004076978e63ae7ad9f8311e4386c34096e507fc61558ec52c89c8a"
 
   url "https://github.com/ipuppyyt/GitWolf/releases/download/v#{version}/GitWolf-#{version}.dmg"
   name "GitWolf"
